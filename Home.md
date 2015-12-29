@@ -19,7 +19,7 @@ As mentioned in the example above, the permission node required to execute the c
 
 ### Commands
 
-> /commandsxl,cxl [console|op|default] [file name of the linked command without .yml]
+> /commandsxl,cxl [console|op|default] [file name of the linked command without .yml] [delay in seconds]
 
 The first argument specifies how the command is executed, the second which one. _/cxl reload_ may be performed to reload the script files. It is recommended to use the built-in [alias feature](http://wiki.bukkit.org/Commands.yml) of CraftBukkit to apply a prettier name to the command.
 
@@ -51,6 +51,6 @@ Wie im Beispiel oben sichtbar, kann die für den Befehl notwendige Permission-No
 
 ### Befehle
 
-> /commandsxl,cxl [console|op|default] [File-Name des verlinkten Befehls ohne .yml-Endung]
+> /commandsxl,cxl [console|op|default] [File-Name des verlinkten Befehls ohne .yml-Endung] [Verzögerung in Sekunden]
 
 Mit dem ersten Argument wird angegeben, wie der Befehl ausgeführt werden soll. Das zweite Argument spezifiziert einen der geladenen Befehle. Mit dem Befehl _/cxl reload_ können die Skript-Files erneut geladen werden. Mit CraftBukkits eingebauter [Alias-Funktion](http://wiki.bukkit.org/Commands.yml) kann der Befehl einen schöneren Namen bekommen.
