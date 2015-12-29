@@ -26,9 +26,9 @@ The first argument specifies how the command is executed, the second which one. 
 ### API
 CommandsXL provides a simple API.
 
-To get a linked command from ID: `CCommand cCommand = CommandsXL.getCCommands().getCCommand(id)`
+To get a linked command from ID: `CCommand cCommand = CommandsXL.getPlugin().getCCommands().getCCommand(id)`
 
-To execute a linked command: `cCommand.execute()`
+To execute a linked command: `new CCommandExecutionTask(Player, CCommand, CommandSender, boolean).runTaskLater(delay)`
 
 For further information, have a look at the [JavaDoc](http://feuerstern.bplaced.net/javadocs/cxl/).
 
