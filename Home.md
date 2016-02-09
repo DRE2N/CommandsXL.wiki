@@ -11,7 +11,7 @@ Each command has its own [YAML](http://yamllint.com) script file out of which it
     commands:
       version: [world]
       help: []
-      deop %player%: []
+      deop %name%: []
     permission: 'my.awesome.permission.node'
 
 The command "/version" will only be executed if the player is in the world world.
@@ -45,7 +45,7 @@ Jeder Befehl hat ein eigenes [YAML](http://yamllint.com)-Skript-File, aus dem er
     commands:
       version: [world]
       help: []
-      deop %player%: []
+      deop %name%: []
     permission: 'my.awesome.permission.node'
 
 Der Befehl "/version" wird nur ausgeführt, wenn der Spieler in der Welt "world" ist.
