@@ -34,6 +34,23 @@ To execute a linked command: `new CCommandExecutionTask(Player, CCommand, Comman
 
 For further information, have a look at the [JavaDoc](http://feuerstern.bplaced.net/javadocs/cxl/).
 
+Of course, you can add CommandsXL as a dependency to your plugin:
+
+    <dependencies>
+        <dependency>
+            <groupId>io.github.dre2n</groupId>
+            <artifactId>commandsxl</artifactId>
+            <version>2.1.2</version>
+        </dependency>
+    </dependencies>
+    ...
+    <repositories>
+        <repository>
+            <id>dre2n-repo</id>
+            <url>http://feuerstern.bplaced.net/repo/</url>
+        </repository>
+    </repositories>
+
 ## Deutsche Dokumentation
 
 ### Grundlegende Informationen
